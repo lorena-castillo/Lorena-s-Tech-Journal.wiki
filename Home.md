@@ -1,11 +1,11 @@
 # Lorena's-Tech-Journal
  ## Course Journal
 
-*[[SYS-140-03]]*
+*[[LAB 0 ]]*
 ... 
 
 # *topics*
-[[Lab 0 ]]
+[[Connect.local ]]
 
  
 
