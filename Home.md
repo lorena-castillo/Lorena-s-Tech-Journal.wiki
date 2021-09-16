@@ -1,5 +1,5 @@
-* Lorena-s-Tech-Journal 
-** Course Journal
+# Lorena-s-Tech-Journal
+ ## Course Journal
 
 * [{SYS-140}]
 ...Topics 
