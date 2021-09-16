@@ -1,0 +1,3 @@
+* 9/09 
+...
+Connect.local helped us reach the "vhorizon" application that later helped as connect to another device that wasn't ours 
