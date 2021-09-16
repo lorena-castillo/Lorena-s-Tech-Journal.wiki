@@ -1,0 +1,1 @@
+In this lab number 0 , we had to explore how to connect and use remote desktop , this gave us an advantage to use our desktops from another device as long as it had 'vhorizon" and had been connected remotely. This 
