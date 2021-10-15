@@ -75,3 +75,88 @@ LIST OF OPEN FILES
 Multiple threads=composed of several independent sub-processes (work on common data)
 Sharing  resources can help effectively if the scheduler is aware of the programs going to be running. The algorithm can’t know but the programmer does. 
 > threads are helpful in this case to organize the execution of a program . // when the scheduler gives the heavyweight processor CPU time. 
+
+
+Threads allow programmers to switch between lightweight processors 
+A processor that uses threads doesn’t  get more CPU time , ordinary process BUT,  CPU time get’s used on threads . Making it more efficient programs 
+Inside the heavyweight process ,threads,scheduled on a FCFS basis ,If not then the program decides to force certain threads  to wait for other threads ,
+Depending on the NO. of threads that number of CPU on time running.
+##Process Scheduling= 
+####Scheduling =  Refers to the sets of policies & mechanisms supported by OS controls the order in which work should be done. Main objective of scheduling is to increase CPU utilization/higher throughput.
+CPU scheduling is the basic operating system that supports multi-programming concepts.
+Scheduling is a fundamental operating system function.
+CPU as a primary computer resource is at the Central operating system design. 
+When having a NO. of computer memory at the same time this helps the CPU be shared among it  this method improves overall efficiency of the computer system to get more work done at a lower time speed. 
+Scheduling GOAL IS TO IMPROVE  SYSTEM PERFORMANCE.
+Maximize throughput
+
+##Memory Overview 
+What's expected of the technocan to be  aware of the the terminology & memory system ,installation process & troubleshooting
+Two main types of memory (RAM & ROM) .Random access memory & Read only memory.
+RAM= video adapter(can be changed)   
+RAM=Volatile -Data goes away when power is removed.
+RAM= Motherboard ram found in the motherboard
+RAM= Stores parts of the running operating system
+
+
+ROM=Non Volatile - Data stays when power is removed
+ROM=Network adapter(no change)
+
+* Dynamic ram 
+DRAM=less expensive but slower
+The 1’s /0’s  inside the chip is refreshed over time; info inside the DRAM get’s leaked out .
+The 1/0’s is written in the memory chip through a “refresh process”
+A rewrite of the info inside the memory chip 
+Refreshing is an outcome of why it run slower 
+Most> memory on a motherboard is DRAM and some < are found at the Static ram (SRAM
+* Static ram 
+SRAM =Most expensive but runs fast
+SRAM is also called cache memory .Hold the most frequently used data so there's no need to slow the DRAM and cause it to waste on data. Accessing info in  cache decreases the time to wait .
+Memory is one of the critical things on the motherboard that can be upgraded.
+
+
+###Planning the memory installation - Memory Module types 
+
+The chipset determines whether or not the memory chip is faster. A chipset is one of the five chips found on the motherboard . 
+The knowledge/control  it hold as circuitry control of the local bus  memory DMA, cache memory 
+A DDR holds 184 pins but down down on what type of DDR the # of pins increase 
+DDR-184 pins
+DDR2 & DDR3 -240 pins * even though those two have same pins they don’t fit in the same memory slot 
+DDR4 -288 pins 
+The aluminum or copper is commonly used to heat spreaders to dissipate the heat away from the memory 
+You can take the other name _____ and clock speed divide that by half and you get No. of MHz it can run through the side bus . 
+Planning the memory installation- Memory Features 
+ Knowing what features the memory holds and type and memory chip is important . 
+Parity helps check the data accuracy  .In an example this would work as taking the ninth bit/parity bit.  
+0 if the No. is even number (2) is 1. & changes are 1 well the odd numbers of 1's. 
+* if there are three 1’s ust add another 1 to make it even .
+
+###Window Disk Caching
+Virtual memory- a way to use a Hard drive as if it was RAM. This allows the system to operate on large applications and multi applications . The Hard Drive  Space memory is dynamic, It works as its own need of weather increasing or decreasing as needed.
+Always put the swap file on a hard drive that contains operating systems , Being able to configure it by adding the Swap file to the operating system. 
+Swap file : block of hard drive space that similar to RAM
+Other names for Swp files are page file & paging files. 
+Try to have sufficient space on the hard drive extra for the virtual memory and cache and keep it cleaned out for non running applications or temporary files.
+Based on the command they give and the Windows No. you can help to configure and free yourself of space. 
+
+
+
+###Monitoring memory usage in Windows
+ For this lesson head to task manager or Ctrl + Alt + Delete and there you are able to visually see the CPU after heading to the heading 
+
+This goes more in depth of what the section means, that is for the CPU tab  the second one followed by the textbook gives an example and defines what could be seen under the memory tab found from task manager. 
+
+
+
+###Flash Memory 
+A flash drive holds data within itself and can be recognized by the Windows operating system + , it’s a small piece that holds a sufficient amount of data on a small carriable drive. Flash memory is a solution.  
+
+
+
+
+
+
+Citation::
+1- GeeksforGeeks. (2020, January 16). Variable (or dynamic) Partitioning in Operating System. 
+https://www.geeksforgeeks.org/variable-or-dynamic-partitioning-in-operating-system/
+2-GeeksforGeeks. (2019, August 14). Requirements of Memory Management System. https://www.geeksforgeeks.org/requirements-of-memory-management-system/
