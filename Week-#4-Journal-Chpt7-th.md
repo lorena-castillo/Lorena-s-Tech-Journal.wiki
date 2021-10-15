@@ -1,24 +1,20 @@
 # Lorena's-Tech-Journal
- ## Course Journal
 
-*[[LAB 0 ]]* 
+# Storage Methods (canvas ) 
 
-
-
-*[[LAB 1 ]]*
-
-*[[Lab2 Data Types]]*
-
-*[[Lab Windows 10 VM creation]]* 
-
-*[[Process Lab :Accessing data in Memory]]*
-
-*[[ Hard Drive Lab]]*
+## Secondary storage management (canvas)
+##  Hard Drive 
+## SSD Overview 
+## Hard Drive Interface Overview
+## Hard drive Preparation
+* cluster
+* Sector
+* Cylinder 
+## Fault Tolerance 
 
 
 
-# topics
-[[Connect.local ]]
+
 
  
 
