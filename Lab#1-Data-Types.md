@@ -6,14 +6,17 @@ The purpose of the lab is to make sure you can define terms learned during week 
 Defining Terms * 
    The following  first two  coding methods are part of the alphanumeric code . As followed ASCII & EBCDIC . 
 
-## ASCII =  The American Standard code information interchange is a way of how to use characters from letters to symbols and even numbers . It's made up of 7 bits that make 128 characters .   
+## ASCII = 
+ The American Standard code information interchange is a way of how to use characters from letters to symbols and even numbers . It's made up of 7 bits that make 128 characters .   
 ASCII has a chart that represents what each character defines, for example if we were to look at  “ % ” this is translated in decimals as 37 and in hexa as 25 . This makes the job easy  similar to hexadecimal except that they  have 16 bases .  They are made up of  A to Z upper and lower case , special characters, # 0-9  &  control  
 
 
-## EBCDIC-  Aka also called “Extended Binary Coded  Decimal Interchange Code” is also made up of  8-bits that are 256 characters long . As we can look at the different between ASCII & EBCDIC bits # , by only one the # of character rise  and  multiply 2x’s . 
+## EBCDIC- 
+ Aka also called “Extended Binary Coded  Decimal Interchange Code” is also made up of  8-bits that are 256 characters long . As we can look at the different between ASCII & EBCDIC bits # , by only one the # of character rise  and  multiply 2x’s . 
     
 
-## Decimal -  The decimal system works with the 10 base system . As when we were children, we would work with the base of 10 . The bases # starts from 0 to 9 ,  It’s quite simple all you have is from 0-9     
+## Decimal -  
+The decimal system works with the 10 base system . As when we were children, we would work with the base of 10 . The bases # starts from 0 to 9 ,  It’s quite simple all you have is from 0-9     
           Ex .  turn 75 to Binary 
 
 
@@ -23,10 +26,12 @@ ASCII has a chart that represents what each character defines, for example if we
 
  0         0       1           0       0            1         0          1        1= 75  
 
-##Binary - Base 2 is used as well as only remembering there are only 2 digits weather  helps determine with the help of bits  if it’s “off or on.” 
+##Binary -
+ Base 2 is used as well as only remembering there are only 2 digits weather  helps determine with the help of bits  if it’s “off or on.” 
   256   128   64        32    16          8         4          2       1   
 2^9    2^8  2^7   2^6  2^5      2^4    2^3     2^2     2^1 
-##Hexadecimal -  Just remember that this conversion has a base of 16 . For example 
+##Hexadecimal - 
+ Just remember that this conversion has a base of 16 . For example 
 
      16^0 = 16     16 ^1= 16      16 ^ 2= 256 
 
