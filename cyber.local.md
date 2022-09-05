@@ -8,7 +8,7 @@ that follows the rest than PT 1.
 #2 Screen shot 
 
 
-Lorena Castillo Sept.6.21
+Lorena Castillo Sept.2.22
 Journal
 In order for technology such as computer and other devices to understand each other
 they use # not words . Such as binary that are either a 1 or a 0 in other words on -or-off .
@@ -19,7 +19,7 @@ that use 16 values and octals .
 0 1 0 1 1 1 1 0 -Binary
 128 64 32 16 8 4 2 1- Decimals
 * Base/raidx= the representation of digits & letters being used to represent
-* Octal - Coming from the spanish word “Ocho” {eight} this is the digits
+* Octal - Coming from the Spanish word “Ocho” {eight} this is the digits
 * Binary - Either it’s a 1 or 0 , only 2 digits can be used .
 * Hexadecimals- Are shown by 16 digits starting from 0-9 then A-F .
 Binary is the determination of weather not the base is turned off or on . We start with
