@@ -26,11 +26,11 @@ The decimal system works with the 10-base system. As when we were children, we w
 
  0         0       1           0       0            1         0          1        1= 75  
 
-##Binary -##
+##Binary ##
  Base 2 is used as well as only remembering there are only 2 digits weather  helps determine with the help of bits  if it’s “off or on.” 
   256   128   64        32    16          8         4          2       1   
 2^9    2^8  2^7   2^6  2^5      2^4    2^3     2^2     2^1 
-##Hexadecimal - 
+##Hexadecimal## 
  Just remember that this conversion has a base of 16 . For example 
 
      16^0 = 16     16 ^1= 16      16 ^ 2= 256 
