@@ -8,15 +8,15 @@ Defining Terms *
 
 ## ASCII = ##
  The American Standard code information interchange is a way to use characters from letters to symbols and even numbers. It's made up of 7 bits that make 128 characters.   
-ASCII has a chart that represents what each character defines; for example, if we look at  “ %,” this is translated in decimals as 37 and Hexa as 25. This makes the job easy, similar to hexadecimal, except that they have 16 bases.  They are made up of  A to Z upper and lower case, special characters, # 0-9  &  control  
+ASCII has a chart that represents what each character defines; for example, if we look at  “ %,” this is translated in decimals as 37 and Hexa as 25. This makes the job easy, similar to hexadecimal, except that they have 16 bases.  They are comprised of  A to Z upper and lower case, special characters, # 0-9  &  control  . Understanding what this means is that human communication and devices communicate are very different, with one mission being for it to be able to work alone. Computers only know ones and zeros, and we humans communicate so easily through images, signs, worse, etc. This is very similar to using Morse code, another way to communicate its case sensitive, just like another way to communicate. 
 
 
 ## EBCDIC- ##
- Aka also called “Extended Binary Coded  Decimal Interchange Code” is made up of  8-bits that are 256 characters long. As we can look at the difference between ASCII & EBCDIC bits #, by only one, the # of characters rises and multiplied 2x’s. 
+ Aka, also called “Extended Binary Coded  Decimal Interchange Code” is made up of  8-bits that are 256 characters long. As we can look at the difference between ASCII & EBCDIC bits #, by only one, the # of characters rises and multiplied 2x’s. 
     
 
 ## Decimal -  ##
-The decimal system works with the 10-base system. As when we were children, we would work with a base of 10. The bases # starts from 0 to 9,  It’s quite simple all you have is from 0-9     
+The decimal system works with the 10-base system. When we were children, we would work with a base of 10. The bases # starts from 0 to 9,  It’s quite simple all you have is from 0-9     
           Ex .  turn 75 to Binary 
 
 
