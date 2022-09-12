@@ -35,24 +35,24 @@ The decimal system works with the 10-base system. When we were children, we woul
 
      16^0 = 16     16 ^1= 16      16 ^ 2= 256 
 
-I.	Convert ASCII “ Hello,friend! ”  -->(Decimal) 
+##	Convert ASCII “ Hello,friend! ”  -->(Decimal) ##
  Hello , friend !
 72,   101   ,108 ,    108 ,   111,   44 ,  32 ,   102,    114,   105,   101,    110,   100 ,    31 
     H     e         l          l        o     (,)      (space )      f      r        i        e        n        d        1 
 
 
-II.	Convert EBCDIC “ Hello, friend! ”  -->(Hexadecimal)
+##	Convert EBCDIC “ Hello, friend! ”  -->(Hexadecimal) ##
    Hello ,  friend ! 
 200  133  147  147  150  107  64      134  153  137  133  149  132  79 
 H       e       l       l     o    (,)    {space}    f     r     i     e      n      d     ! 
 
 
-III.	Convert  “ This class is great!”  from hexadecimals -> ASCII 
+##	Convert  “ This class is great!”  from hexadecimals -> ##
 This     {space }      class     {space}  is    {space}        great !
 54  68  69 73  {20}  63 6C  61  73  73 {20} 69 73 {20}  67 72 65 61 74 21 
 
 
-IV.	Convert (hexa)  “ ff ” from binary to decimals 
+##	Convert (hexa)  “ ff ” from binary to decimals ##
     FF =>  Binary Base 2 1110 1110 => Decimal 15 , 15  
 
 
@@ -68,7 +68,7 @@ D.	Binary
                                 Off,Off , 2, Off , = 2         8+ 4+Off + 1 = 13 
 
 
-VI.	Convert Binary #   0   0   1   0              1101    to dec -> hexa
+##	Convert Binary ##   0   0   1   0              1101    to dec -> hexa
 ➔	                    0010 (two hexadecimal) ( two decimal place ) 
 ➔	                   1101  ( D  hexadecimal ) ( 13 Decimal ) 
 
